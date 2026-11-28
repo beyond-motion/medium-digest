@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-11-28-context-engineering-deep-dive",
+    "title": "Deep dive into context engineering for AI agents",
+    "author": "clara",
+    "date": "2026-11-28T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/code-like-a-girl/deep-dive-into-context-engineering-for-ai-agents-584bf3e578df",
+    "status": "processed",
+    "excerpt": "context engineering 四板斧（offload/retrieve/isolate/reduce）的深化版：context rot 的机制是注意力预算随 token 数 n² 摊薄；compaction 的难点不在摘要而在「什么该幸存」——继续约束未来行动的事实（失败的路线、已建的文件、失效的假设）否则你会得到一份人读着舒服、Agent 用不上的漂亮摘要；多 Agent 通信是「经接口的状态转移」而非共享记忆；记忆没有修订机制就是过期信念的填埋场。",
+    "image": "covers/2026-11-28-context-engineering-deep-dive.svg",
+    "cardImage": "covers/2026-11-28-context-engineering-deep-dive.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-28-context-engineering-deep-dive.md"
+  },
+  {
+    "slug": "2026-11-28-poets-and-products",
+    "title": "Poets and Products",
+    "author": "Sethu Raman Omanakuttan",
+    "date": "2026-11-28T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@sethuramanomanakuttan/poets-and-products-a255bedbc72d",
+    "status": "processed",
+    "excerpt": "诗人与造产品的人面对同一个问题：没人清晨醒来觉得世界缺另一首诗/另一个 App，但总有人还是做了——莎士比亚之前没人提交过「悲剧」需求单；几周的工夫换来别人三十秒的阅读（看不见的工作是造物的一部分）；十一人读完、妈妈算两个用户；信念不是别人会在乎的证据；偶有人在对的时刻遇上它、把它织进自己的故事——创造者可能永远不会知道。「没人要另一首诗。但如果我们只做人们已经知道自己想要的东西，世界会非常乏味。」",
+    "image": "covers/2026-11-28-poets-and-products.svg",
+    "cardImage": "covers/2026-11-28-poets-and-products.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-28-poets-and-products.md"
+  },
+  {
     "slug": "2026-11-27-agent-evals-judge",
     "title": "Evals for AI Agents: From Harness to a Judge You Can Trust",
     "author": "Amr Belal",
