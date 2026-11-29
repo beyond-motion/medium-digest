@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-11-29-code-cheap-operate-cost",
+    "title": "Code Is Cheap. What Will It Cost to Operate?",
+    "author": "Richard J. Wolff",
+    "date": "2026-11-29T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@wolffrichardj/code-is-cheap-what-will-it-cost-to-operate-e21f60f2b5da",
+    "status": "processed",
+    "excerpt": "当「再造一份」近乎零成本，期望会悄悄溜进后续工作：复制的提示词带着已失效的假设、复用的 Agent 把一次用户请求放大成对接收系统的洪流（MCP 同步扇出 vs 批量作业 ID+队列）、多层独立重试放大一次失败、没有幂等就重复写；被依赖而责任未定=「判断债」；正确的会计单位是「每个被接受的结果的成本」且必须并报失败与延迟——接手下一份拷贝前的四问。",
+    "image": "covers/2026-11-29-code-cheap-operate-cost.svg",
+    "cardImage": "covers/2026-11-29-code-cheap-operate-cost.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-29-code-cheap-operate-cost.md"
+  },
+  {
+    "slug": "2026-11-29-ai-tools-make-users-better",
+    "title": "Most AI tools make users faster. The best AI tools make users better.",
+    "author": "Daisy Chen",
+    "date": "2026-11-29T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/user-experience-design-1/most-ai-tools-make-users-faster-the-best-ai-tools-make-users-better-471bac7c7f86",
+    "status": "processed",
+    "excerpt": "「老虎机时刻」：AI 把问题交回你手里，你盯着报错打一句「fix this」像拉老虎机——那是关系的失败不是 AI 的失败。基于 Bainbridge《自动化的讽刺》（1983）的四件套设计框架：识别任务四阶段/按出错代价与时间紧迫度选人类控制档位/信任校准防两端失效（misuse 过度信任=接受按钮变橡皮图章；disuse 35:1 误报比让司机直接关警告）/为共同进化而设计——「执行技能」正在让位于「评估技能」。",
+    "image": "covers/2026-11-29-ai-tools-make-users-better.svg",
+    "cardImage": "covers/2026-11-29-ai-tools-make-users-better.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-29-ai-tools-make-users-better.md"
+  },
+  {
     "slug": "2026-11-28-context-engineering-deep-dive",
     "title": "Deep dive into context engineering for AI agents",
     "author": "clara",
