@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-11-30-looped-transformers",
+    "title": "Looped Transformers: One Block, Many Laps",
+    "author": "Carmine De Stefano",
+    "date": "2026-11-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/towards-artificial-intelligence/looped-transformers-one-block-many-laps-674556bc42f7",
+    "status": "processed",
+    "excerpt": "循环 Transformer：深度不必买新权重，可以用时间买——k 层块跑 L 圈=计算 k×L、内存只存 k；四行代码的思想两年内走出论文（Universal Transformer→ALBERT→Giannou 手写权重把循环块变成可编程计算机→Saunshi「L 圈≈L 步思维链」→Huginn 潜在推理→Ouro 2.6B 比肩 8B、TRM 七百万参数 ARC-AGI-1 45%）；循环不增加存储（两种模型都约 2 bits/权重）、代价是时间与训练稳定性；11-30 更正：Thinking Machines 11-20 已发布 26.4B 的 Inkling 2 Mini（中层每 token 跑 3 圈）。",
+    "image": "covers/2026-11-30-looped-transformers.svg",
+    "cardImage": "covers/2026-11-30-looped-transformers.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-30-looped-transformers.md"
+  },
+  {
+    "slug": "2026-11-30-jax-random-key-split",
+    "title": "Why Does JAX Make You Split a Random Key?",
+    "author": "Ali Nawaz",
+    "date": "2026-11-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@alleynawaz/why-does-jax-make-you-split-a-random-key-cc8db97bd00d",
+    "status": "processed",
+    "excerpt": "NumPy 的生成器记住自己在序列中的位置（两次调用两个不同数组），JAX 的 key 调用后原封不动（同 key 同设定=同结果）——fresh draw 必须自己供 fresh key；dropout 复用同一 key 时权重在更新、mask 却每步相同（bug 极易漏检）；fold_in(root, step) 让调试第 700 步可以直接造出那一步的 key；两图各自持 key 后裁剪结果与处理顺序无关——可并行、可复现、可单图调试，这就是 JAX 显式随机数的设计理由。",
+    "image": "covers/2026-11-30-jax-random-key-split.svg",
+    "cardImage": "covers/2026-11-30-jax-random-key-split.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-30-jax-random-key-split.md"
+  },
+  {
+    "slug": "2026-11-30-silent-model-failure-delayed-labels",
+    "title": "Your AI Model Could Be Failing Silently. How Would You Know?",
+    "author": "Dinesh S J",
+    "date": "2026-11-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@dineshsj/your-ai-model-could-be-failing-silently-how-would-you-know-b8d480ef4b9c",
+    "status": "processed",
+    "excerpt": "延迟标签监测问题：电商延迟预测的「真值」要等配送完成才到账——100 条预测里 48 对/12 错/40 待定，只看已完成的 80% 其实可能是 48%~88% 之间的任何数；Delayed Label Monitor 用固定队列+Hoeffding 保守误差区间（当前下界超参照上界 5 个百分点才报警）替代点估计对比；地理上报差异巨大（北部 71% 待定 vs 圣保罗 6.7%）；检测漂移≠解决漂移：100 次实验全部检出有害漂移、但 120 天窗口无人候选晋级、160 天全部晋级——「没有报警不等于模型安全」。",
+    "image": "covers/2026-11-30-silent-model-failure-delayed-labels.svg",
+    "cardImage": "covers/2026-11-30-silent-model-failure-delayed-labels.svg",
+    "hash": "",
+    "file": "content/articles/2026-11-30-silent-model-failure-delayed-labels.md"
+  },
+  {
     "slug": "2026-11-29-code-cheap-operate-cost",
     "title": "Code Is Cheap. What Will It Cost to Operate?",
     "author": "Richard J. Wolff",
