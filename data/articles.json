@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-01-visualisation-101",
+    "title": "Visualisation 101: Choosing the Best Visualisation Type",
+    "author": "Mariya Mansurova",
+    "date": "2026-12-01T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/data-science/visualisation-101-choosing-the-best-visualisation-type-3a10838b150d",
+    "status": "processed",
+    "excerpt": "TDS Archive 经典：分析师的主产物是影响数据驱动的决策而非数字本身——Anscombe 四重奏证明只看汇总统计会翻车；Cleveland & McGill 1984 视觉编码准确度排序（位置>长度>斜率>角度>面积>体积>色相饱和度）；Stephen Few 七用例选图框架逐一套解（时间序列折线不强制零基线 vs 条形图必须零基线；饼图不推荐因为角度比长度难读；直方图要归一化；多类目分布用箱线图），附全套 Plotly/Matplotlib/Seaborn 实操。",
+    "image": "covers/2026-12-01-visualisation-101.svg",
+    "cardImage": "covers/2026-12-01-visualisation-101.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-01-visualisation-101.md"
+  },
+  {
     "slug": "2026-11-30-looped-transformers",
     "title": "Looped Transformers: One Block, Many Laps",
     "author": "Carmine De Stefano",
