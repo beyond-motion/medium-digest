@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-02-nvidia-mps-colocation",
+    "title": "Co-Locating LLM Inference with Other GPU Workloads Using NVIDIA MPS",
+    "author": "Chaim Rand",
+    "date": "2026-12-02T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@chaimrand/co-locating-llm-inference-with-other-gpu-workloads-using-nvidia-mps-055fb249232a",
+    "status": "processed",
+    "excerpt": "Agent 时代把开源模型放上专属 GPU 的经济账经常不划算：用 NVIDIA MPS 把 vLLM 推理（Qwen3.8-27B、128K 上下文）与 ViT 训练共置到同一台 4 GPU 服务器——推理限 32GB/优先级 0、训练限 12GB/优先级 1；实测推理 TTFT 涨 1.8×、总延迟涨 2.4×（65→26.7 chunks/s），训练在推理活跃时仅降 12.9%（3100→2700 samples/s）；MPS 缺动态调节（无法只在推理活跃时压训练）；适合轻/突发推理+可容忍背景训练的组合，持续高利用率或严延迟场景请上双服务器。",
+    "image": "covers/2026-12-02-nvidia-mps-colocation.svg",
+    "cardImage": "covers/2026-12-02-nvidia-mps-colocation.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-02-nvidia-mps-colocation.md"
+  },
+  {
+    "slug": "2026-12-02-netflix-glownet-hdr",
+    "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+    "author": "Leo Isikdogan et al. (Netflix Technology Blog)",
+    "date": "2026-12-02T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/netflix-techblog/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+    "status": "processed",
+    "excerpt": "画质常被简化成分辨率一个数字，但每个像素还需要位深、动态范围与色彩信息才能活过合成、调色与 HDR 收尾——GlowNet 把压缩低保真的显示参考 SDR 媒体重构为未压缩高保真的场景参考 ACES2065-1 数据（去压缩伪影/8→16bit/扩动态范围色域/上采样 4K），三引擎分工（结构/场景/颜色，3D 高斯混合）；EnergaCAMERIMAGE 2025 调色师盲测：更易调色、最低拒用率、色彩深度与动态范围比分辨率更要紧（4K 只是入场券）；±3 档曝光不散架。",
+    "image": "covers/2026-12-02-netflix-glownet-hdr.svg",
+    "cardImage": "covers/2026-12-02-netflix-glownet-hdr.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-02-netflix-glownet-hdr.md"
+  },
+  {
     "slug": "2026-12-01-visualisation-101",
     "title": "Visualisation 101: Choosing the Best Visualisation Type",
     "author": "Mariya Mansurova",
