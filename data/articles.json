@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-03-the-questions-were-left-with",
+    "title": "The Questions We’re Left With",
+    "author": "Cordero Core",
+    "date": "2026-12-03T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@cdcore/the-questions-were-left-with-c0553acd997d",
+    "status": "processed",
+    "excerpt": "「How We Got Here」系列第 25/25 收官篇：起点是那些资深的科研软件工程师压低声音问「我写了一辈子代码，为什么看不懂 Claude 在干什么」；四道没放下的问题——「测试通过」与「理解为何安全」第一次裂成两个主张、本周正在被否决的想法（「我看不出它怎么行」≠「它不行」）、技术知识决定不了机器该承载谁的价值观、以及当机器一小时的产出超过我一天能审计的量——「我不想变成发布自己不理解的东西的人。我也没解决。」",
+    "image": "covers/2026-12-03-the-questions-were-left-with.svg",
+    "cardImage": "covers/2026-12-03-the-questions-were-left-with.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-03-the-questions-were-left-with.md"
+  },
+  {
+    "slug": "2026-12-03-rusty-skill-agent-failure",
+    "title": "The Skill You Need When the Agent Fails Is Getting Rusty",
+    "author": "Devrim Ozcay",
+    "date": "2026-12-03T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/engineering-playbook/the-skill-you-need-when-the-agent-fails-is-getting-rusty-72f3f13dbab0",
+    "status": "processed",
+    "excerpt": "2026 年 12 月的新论文重启 Bainbridge 四十年前的警告：编码 Agent 写得比我们审得快，加快审阅治不了旧病——看过自动化系统的人会在两件事上退化：察觉罕见失败、自动化停止时亲手干活；「例外评审」的口号会被采纳、例外路径上那个保持锋利的人会被跳过——「例外路径塌掉的那一刻：评审者迟疑了，然后去问同一个模型它怎么想。那一刻你有的不是例外路径，是一个意见箱。」每月一次用上季度真实事故做「工具关闭的第一遍」训练——「一个月一道疤，胜过一张关于人类监督的海报。」",
+    "image": "covers/2026-12-03-rusty-skill-agent-failure.svg",
+    "cardImage": "covers/2026-12-03-rusty-skill-agent-failure.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-03-rusty-skill-agent-failure.md"
+  },
+  {
     "slug": "2026-12-02-nvidia-mps-colocation",
     "title": "Co-Locating LLM Inference with Other GPU Workloads Using NVIDIA MPS",
     "author": "Chaim Rand",
