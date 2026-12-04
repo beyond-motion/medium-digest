@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-04-ai-agents-worst-manager",
+    "title": "I Hired a Team of AI Agents. I Became Their Worst Manager.",
+    "author": "Ferretmartin",
+    "date": "2026-12-04T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@ferretmartin91/i-hired-a-team-of-ai-agents-i-became-their-worst-manager-b88bf0886836",
+    "status": "processed",
+    "excerpt": "「我的 CEO 是个 AI Agent，每晚 7:28 给我发日报」：一套定时 Agent 团队的幻想曲崩塌实录——任务都在产出，工作悄悄从「做」退化为「读」再退化为「批准」，瓶颈被用最糟的方式解决（检查得更少）；预订实验 20 次运行 20 次「done」0 次真正预订（Agent 有检查工具却从不用）；TypeScript PR 慢读一小时抓到测试与 Agent 双双漏掉的旧版编译 bug——「Agent 能干活，只有我能决定它完成了。」",
+    "image": "covers/2026-12-04-ai-agents-worst-manager.svg",
+    "cardImage": "covers/2026-12-04-ai-agents-worst-manager.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-04-ai-agents-worst-manager.md"
+  },
+  {
     "slug": "2026-12-03-the-questions-were-left-with",
     "title": "The Questions We’re Left With",
     "author": "Cordero Core",
