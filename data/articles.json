@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-05-agentic-system-memory",
+    "title": "Memory in an agentic system",
+    "author": "lzhangstat",
+    "date": "2026-12-05T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@lzhangstat/memory-in-an-agentic-system-2df265eeda07",
+    "status": "processed",
+    "excerpt": "Agent 记忆全景：记忆≠上下文窗口（记忆=系统选择保留并日后可用的，上下文=模型当前看到的）；四类记忆（工作/情景/语义/程序化）；写入管线（候选抽取→准入策略→去重归一→按信任层级解决冲突且保留历史可审计）；存储按数据特性选型（PostgreSQL+pgvector+Redis+对象存储，图库仅在关系查询值得时）；检索读路径（混合检索+重排+上下文预算+Self-RAG）；巩固与遗忘（效用分数；遗忘≠删除——过期/归档/取代/限权都是）；多 Agent 三架构与四大生产挑战（记忆投毒/租户隔离/过期记忆/检索延迟）；三级评估与自管理记忆控制器（上下文老虎机）。",
+    "image": "covers/2026-12-05-agentic-system-memory.svg",
+    "cardImage": "covers/2026-12-05-agentic-system-memory.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-05-agentic-system-memory.md"
+  },
+  {
+    "slug": "2026-12-05-model-redirect-cost",
+    "title": "The model your app calls may not be the one that answers",
+    "author": "Swatantra",
+    "date": "2026-12-05T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@swatantraUX/the-model-your-app-calls-may-not-be-the-one-that-answers-16756dbd61b7",
+    "status": "processed",
+    "excerpt": "Gemini 4 Argon 发布九周后退役、调用自动路由到 Carbon 按 Carbon 费率计费——本月四个模型串都开始「以别的模型应答」且代码零改动；引介价到期后 3.8 Flash 输入价翻倍；三个前置防护：按「模型可能翻倍」定价且大头给小模型（涨价只落在小切片）、每模型留 20 条已批准样例定期重跑（测试不会报重定向，样例会）、日志同时记请求的与实际应答的模型（无日志的重定向是无人能看见的变更）。",
+    "image": "covers/2026-12-05-model-redirect-cost.svg",
+    "cardImage": "covers/2026-12-05-model-redirect-cost.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-05-model-redirect-cost.md"
+  },
+  {
     "slug": "2026-12-04-ai-agents-worst-manager",
     "title": "I Hired a Team of AI Agents. I Became Their Worst Manager.",
     "author": "Ferretmartin",
