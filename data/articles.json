@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-07-the-leader-takes-care-of-the-group",
+    "title": "“The leader takes care of the group”",
+    "author": "Libby DeLana",
+    "date": "2026-12-07T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@parkhere/the-leader-takes-care-of-the-group-521b7ed3d5eb",
+    "status": "processed",
+    "excerpt": "64 岁的晨行者从 Keri Russell 一句话出发：「领队照顾的是队伍」——《创世记》里回头成盐柱的罗得之妻与《奥德赛》里回头失去欧律狄刻的俄耳甫斯之后，另一种回头的含义：确认身后的人还好；徒步队伍里走在最后的人最先知道谁掉队；大象女族长凭旱年水源的记忆带全家渡荒；三十余年广告生涯里最被铭记的时刻不是获奖提案而是「回家吧，这有我」——领导力也许是最古老的一种关怀。",
+    "image": "covers/2026-12-07-the-leader-takes-care-of-the-group.svg",
+    "cardImage": "covers/2026-12-07-the-leader-takes-care-of-the-group.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-07-the-leader-takes-care-of-the-group.md"
+  },
+  {
+    "slug": "2026-12-07-netflix-genai-observability",
+    "title": "How Netflix Sees Inside GenAI Requests",
+    "author": "Netflix Technology Blog",
+    "date": "2026-12-07T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@netflixtechblog/how-netflix-sees-inside-genai-requests-09a835d6335a",
+    "status": "processed",
+    "excerpt": "Netflix GenAI 请求捕获工程：理解一次 GenAI 交互需要的不只是延迟与状态码——得看见发给了模型什么、模型回了什么；服务网格代理（proxyd/Envoy）成为跨 API 与供应商的一致观测点；首版 on-host 设计暴露四限（抢主机资源/主机消失丢未读数据/SSE 碎片变行/>10MB 正文丢失）；改进版 off-host 数据日志集群（短同步依赖留在网关主机、SSE 增量重组为单条分析记录、进程级字节预算、>阈值正文转对象存储以 URI content part 表示、过滤认证头+加密+90 天过期）；「把 GenAI 请求捕获当作它自己的数据管线，而不只是又一份应用日志。」",
+    "image": "covers/2026-12-07-netflix-genai-observability.svg",
+    "cardImage": "covers/2026-12-07-netflix-genai-observability.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-07-netflix-genai-observability.md"
+  },
+  {
+    "slug": "2026-12-07-rate-limit-two-copies",
+    "title": "Our limit was 10 posts a minute. Two server copies let 14 through.",
+    "author": "Prattle team",
+    "date": "2026-12-07T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@prattle/our-limit-was-10-posts-a-minute-two-server-copies-let-14-through-b047bd5ba259",
+    "status": "processed",
+    "excerpt": "生产环境 2.2 秒放进 14 条帖（限制 10 条/分钟）：双副本各自计数各自放行 10 的均分方案在负载模拟里 2 副本即 90% 误拒；改 m+3√m 余量后 0.2% 但小限制全放行（那 14 条）；Postgres 共享计数第一版每限一个事务——通道读跌 31%（5→11 次往返、12 副本 180 连接超 178 上限）；合并为单语句 RETURNING 恢复 11,118 读/秒；MCP 之上限流拒绝是带 isError 的正常工具结果而非 HTTP 错误；五处仍然松的地方自己列出。",
+    "image": "covers/2026-12-07-rate-limit-two-copies.svg",
+    "cardImage": "covers/2026-12-07-rate-limit-two-copies.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-07-rate-limit-two-copies.md"
+  },
+  {
     "slug": "2026-12-05-agentic-system-memory",
     "title": "Memory in an agentic system",
     "author": "lzhangstat",
