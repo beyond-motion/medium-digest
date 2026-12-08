@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-08-trust-ai-agent-hard-part",
+    "title": "Building an AI Agent Was Easy. Learning to Trust It Was the Hard Part.",
+    "author": "Dlgillead",
+    "date": "2026-12-08T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@dlgillead/building-an-ai-agent-was-easy-learning-to-trust-it-was-the-hard-part-715d473c982b",
+    "status": "processed",
+    "excerpt": "让 Agent 正确 behaving 一次 ≠ 工程出一个可靠 behaves 的 Agent：注入攻击首测通过、重复三遍 2/3 中招（Agent 把攻击者的标记附进了正常回答）——强化提示词只把中招率降到 1/3 且无法归因，改在应用层做「工具输出完整性校验」（逐条比对已批准知识库）后 6/6 全部拦截；LLM 评审器自己也会出错（把两条独立事实当成了未记载关系的证据；多轮评测漏传身份上下文——「更让人后怕的是我差点接受了它的判断、去改一个本来正确的 Agent」）；提示词改了太多遍变成大泥球、单次提问 4 次模型调用 1 万 token 撞上 3 万/分钟限流——把提示词变更当代码变更管理。",
+    "image": "covers/2026-12-08-trust-ai-agent-hard-part.svg",
+    "cardImage": "covers/2026-12-08-trust-ai-agent-hard-part.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-08-trust-ai-agent-hard-part.md"
+  },
+  {
+    "slug": "2026-12-08-tabdiff-rebuild",
+    "title": "We rebuilt TabDiff from scratch. A plain shared noise schedule beat the learned ones.",
+    "author": "Aman malik",
+    "date": "2026-12-08T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@amanhmalik/we-rebuilt-tabdiff-from-scratch-a-plain-shared-noise-schedule-beat-the-learned-ones-8656320608dd",
+    "status": "processed",
+    "excerpt": "三人课程项目从零复现 ICLR 2025 表格扩散模型 TabDiff（糖尿病住院数据 101,766 条）：大部分如宣传所言（real-vs-fake 0.596 遥胜 CTGAN 0.973/TVAE 0.999、保留真实数据 98% 的价值、距离检验 0.50 无记忆）；但两个结果翻车——各列习得噪声日程全面输给固定共享日程（习得参数 7/9 顶到上限 19.3-19.9=训练信号推向极端的警示）；官方代码的「填空工具」泄漏成员信息（攻击分 0.70）而标准距离检验 0.51 给了虚假安心——「通过距离检验≠模型私密」，任何以真实记录为条件的特征都要单独做泄露测试。",
+    "image": "covers/2026-12-08-tabdiff-rebuild.svg",
+    "cardImage": "covers/2026-12-08-tabdiff-rebuild.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-08-tabdiff-rebuild.md"
+  },
+  {
     "slug": "2026-12-07-the-leader-takes-care-of-the-group",
     "title": "“The leader takes care of the group”",
     "author": "Libby DeLana",
