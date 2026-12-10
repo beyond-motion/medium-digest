@@ -4,3 +4,6 @@ dist/
 public/article-images/
 .mimosa/
 __pycache__/
+
+# 本地备份文件不入库（2026-12-09）
+*.bak_*
