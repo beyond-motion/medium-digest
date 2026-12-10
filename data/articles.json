@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-10-gpt2-notepad-kv-cache",
+    "title": "I gave GPT-2 a notepad, and it wrote over 500 times faster",
+    "author": "Murad",
+    "date": "2026-12-10T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@baymuratabdimuratov/i-gave-gpt-2-a-notepad-and-it-wrote-over-500-times-faster-a4b130560289",
+    "status": "processed",
+    "excerpt": "一个 70B 模型握着一段 8192-token 对话要在显存里留 2.68 GB「笔记」（KV cache）；若每个注意力头各记各的则是 21.5 GB——两张 80GB 卡装完权重只剩 18.9 GB，连一段对话都放不下。作者给自己的 TypeScript 版 GPT-2 加了缓存：300 token 逐位对拍全 50,257 个分数最大差恰好 0（缓存是精确的，只改速度不改答案）；无缓存时每 token 线性增长约 72 ms、1000 token 时写一个字要 72 秒，加缓存后稳定在 96-130 ms——提速 526-556 倍。原因：注意力只占 16%，缓存砍掉的正是每词重复的 84%。推理算术 2×层数×KV头数×头维×字节数 + GQA「学习组共享笔记」（64 头→8 组，21.5GB→2.68GB，0 段对话→7 段）；长对话贵的是每 token 不是总量。",
+    "image": "covers/2026-12-10-gpt2-notepad-kv-cache.svg",
+    "cardImage": "covers/2026-12-10-gpt2-notepad-kv-cache.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-10-gpt2-notepad-kv-cache.md"
+  },
+  {
+    "slug": "2026-12-10-three-choices-ai-benchmark-score",
+    "title": "The Three Choices Hiding Inside Every AI Benchmark Score",
+    "author": "Cordero Core",
+    "date": "2026-12-10T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@cdcore/the-three-choices-hiding-inside-every-ai-benchmark-score-a4765c76f8d0",
+    "status": "processed",
+    "excerpt": "Benchmark Bootcamp 系列第 1/28 期：每个基准分数背后藏着三个选择——数据集（路线）、评分器（考官清单）、汇总规则（及格线）。同一条模型回复「about 30 stops」可以被精确答案键判错、数字抽取器判对、量规判错——没问模型第二句话，三个评分器已给出两错一对。同一批 200 条回复，严格答案键得 61%、数字抽取器得 87%——发布图表上 61%→87% 看起来像重大提升，其实只换了评分。分数的出处三查：论文查数据集、方法页查评分器、图表脚注查测试设置（pass@1/五次平均/带工具）。证据卡七问+Your eval 第一步：先写下「这个 eval 要为哪个决策服务」。",
+    "image": "covers/2026-12-10-three-choices-ai-benchmark-score.svg",
+    "cardImage": "covers/2026-12-10-three-choices-ai-benchmark-score.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-10-three-choices-ai-benchmark-score.md"
+  },
+  {
+    "slug": "2026-12-10-netflix-ghost-ads-uplift",
+    "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+    "author": "Colin Gray, Qianwei Shen, Yan Yang",
+    "date": "2026-12-10T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/netflix-techblog/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d",
+    "status": "processed",
+    "excerpt": "Netflix 广告层 2.5 亿月活观众的广告效果测量：随机分组的「资格实验」测的是 ad eligibility 而非 exposure——20% 曝光率下前者低估 5 倍；只比「看到广告的处理组 vs 全体对照组」又破坏随机化（帽子广告会命中爱帽子的人）。Ghost ads 方案：对照组的广告机会照常进入真实拍卖、走完定向/排序/竞价全流程，若焦点广告胜出则在最后一步扣下、投放次优广告、记一条 ghost impression——反事实不用模拟、直接从活体拍卖里长出来。三阶段实现（MurmurHash3 随机化/单一环节强制/影子日志）+三指标质量监控+滚动 rpSRM 生态监控；Brand Lift 用逆倾向分数重加权修正无响应偏差，Conversion Lift 靠 CAPI+Pixel+身份解析；赛前/赛中/赛后三层产品化。",
+    "image": "covers/2026-12-10-netflix-ghost-ads-uplift.svg",
+    "cardImage": "covers/2026-12-10-netflix-ghost-ads-uplift.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-10-netflix-ghost-ads-uplift.md"
+  },
+  {
     "slug": "2026-12-09-silver-medal-breaking-ai-agents",
     "title": "A silver medal for breaking AI agents: I predicted my best attack would score zero",
     "author": "Samuel Sundararaman",
