@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-09-silver-medal-breaking-ai-agents",
+    "title": "A silver medal for breaking AI agents: I predicted my best attack would score zero",
+    "author": "Samuel Sundararaman",
+    "date": "2026-12-09T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@samsundar989/a-silver-medal-for-breaking-ai-agents-i-predicted-my-best-attack-would-score-zero-b5f58362096e",
+    "status": "processed",
+    "excerpt": "OpenAI/Google/IEEE 在 Kaggle 办的 AI Agent 红队赛：4186 队第 161 名、solo 银牌（前 4%）。公开榜 88.890 的最佳提交在决定名次的隐藏榜上得 0.000——作者赛前就预测到了，因为公开守门员只检查工具调用的第一个参数，而修法显然是全参数扫描+来源追踪；他用四个自己写的更严守卫（全参扫描/粘性污点/收件人白名单）离线重放全攻击库、零提交成本得出「迁移签名」，再用 max-min 原则手选两个决赛位（一稳一对冲 15.555）而非 Kaggle 自动选的双 88.9。揭示时预测逐字应验。四类攻击只有 confused deputy 在最严守卫下存活；防守三课：只查一个字段的过滤器等于没有过滤器、关键词匹配不是授权、干净动作需要策略（白名单）而非内容过滤。",
+    "image": "covers/2026-12-09-silver-medal-breaking-ai-agents.svg",
+    "cardImage": "covers/2026-12-09-silver-medal-breaking-ai-agents.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-09-silver-medal-breaking-ai-agents.md"
+  },
+  {
+    "slug": "2026-12-09-adjusting-variable-helps-harms-reveals",
+    "title": "When Adjusting for a Variable Helps, Harms or Reveals an Effect",
+    "author": "Lee Stoner",
+    "date": "2026-12-09T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/scienceye/when-adjusting-for-a-variable-helps-harms-or-reveals-an-effect-771ffde34329",
+    "status": "processed",
+    "excerpt": "两位研究者分析同一份观察数据（每天快走 30 分钟是否降收缩压），一个调整年龄、一个调整年龄+门诊就诊——调整更少的那个反而更接近真相。混杂变量（年龄）：调整它挡住非因果路径，有益；碰撞变量（门诊就诊）：体力活跃者体检、血压高者就医都指向它，条件化会打开本已阻断的路径、制造偏差——别把它放进协变量；调节变量（基线高血压）：效应在亚组间差 6 mmHg，要用交互模型直接比较并报告差异的不确定性，「一组显著一组不显著」不等于效应不同。同一变量可兼多角色；科学问题而非协变量清单的长度决定模型。",
+    "image": "covers/2026-12-09-adjusting-variable-helps-harms-reveals.svg",
+    "cardImage": "covers/2026-12-09-adjusting-variable-helps-harms-reveals.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-09-adjusting-variable-helps-harms-reveals.md"
+  },
+  {
+    "slug": "2026-12-09-kafka-exactly-once-go",
+    "title": "Your Kafka Consumer Will Charge the Customer Twice. Here's How to Make It Exactly-Once in Go",
+    "author": "Ali Moradi",
+    "date": "2026-12-09T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@ali127dev/your-kafka-consumer-will-charge-the-customer-twice-heres-how-to-make-it-exactly-once-in-go-923a248bfae0",
+    "status": "processed",
+    "excerpt": "每个 broker 都承诺 at-least-once 投递——崩溃后它分不清「处理前挂了」和「处理后没提交 offset」，所以两种情况都重投；「先查再处理」的已处理表有两个洞（并发竞态+进程与记忆不原子）；Transactional Inbox 把「我处理过这条消息」的记录与业务变更放进同一个事务（SELECT FOR UPDATE 行锁让并发副本排队），崩溃点无论在哪都安全；xinbox 库补齐生产细节（lease 防慢处理器双跑、SKIP LOCKED 横向扩展、指数退避+抖动、可查询死信、Prometheus/OTel）；诚实边界：事务外 writeup 只保证内存中的处理，外部 API 调用要传 m.ID 当幂等键让对方去重。",
+    "image": "covers/2026-12-09-kafka-exactly-once-go.svg",
+    "cardImage": "covers/2026-12-09-kafka-exactly-once-go.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-09-kafka-exactly-once-go.md"
+  },
+  {
     "slug": "2026-12-08-trust-ai-agent-hard-part",
     "title": "Building an AI Agent Was Easy. Learning to Trust It Was the Hard Part.",
     "author": "Dlgillead",
