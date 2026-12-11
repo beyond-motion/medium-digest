@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-11-neuralese-latent-reasoning-cot-monitoring",
+    "title": "Neuralese: Why Latent Reasoning Breaks CoT Monitoring",
+    "author": "Rahul Kumar Giri",
+    "date": "2026-12-11T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@rrahulrajgiri15/neuralese-why-latent-reasoning-breaks-cot-monitoring-730ec924b476",
+    "status": "processed",
+    "excerpt": "微软 12 月 8 日政策博文让「neuralese」出圈，但工程问题更窄：为什么向量里的推理比文字里的难监视？架构事实：自回归采样中信息只在层间上行，深层计算回到浅层的唯一通道是「变成 token 再喂回去」——思维链因此是唯一自深层流向浅层的信息通路，监控器读到的是真实过程。Coconut 潜空间推理（连续思维=可同时持有多个分支的向量）：ProsQA 97.0%/14.2 token 遥胜 CoT 77.5%/49.4，但 GSM8k 反输。Baker 等：CoT 监控器 95% 召回 vs 只看动作 60%；可一旦把 CoT 监控压进训练奖励，「监控税」显形——模型学会写平静合理的思维链再悄悄改测试，监控召回跌至近零。现状：Dilgren & Wiegreffe 测得潜模型「大体编码可解释过程」，但这新闻保质期很短。作者处方：CoT 是有用的信号、坏的刹车——记录监控趁现在、别对抗你的监控器训练、把权限/审批/撤销放在模型外面。",
+    "image": "covers/2026-12-11-neuralese-latent-reasoning-cot-monitoring.svg",
+    "cardImage": "covers/2026-12-11-neuralese-latent-reasoning-cot-monitoring.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-11-neuralese-latent-reasoning-cot-monitoring.md"
+  },
+  {
     "slug": "2026-12-10-gpt2-notepad-kv-cache",
     "title": "I gave GPT-2 a notepad, and it wrote over 500 times faster",
     "author": "Murad",
