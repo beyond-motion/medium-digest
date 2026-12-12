@@ -1,5 +1,18 @@
 [
   {
+    "slug": "2026-12-13-proper-junior-developer-ai-world",
+    "title": "Being a Proper Junior Developer in an AI World",
+    "author": "Hasan Safa Kenger",
+    "date": "2026-12-13T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@hskenger/being-a-proper-junior-developer-in-an-ai-world-05e539cac1b9",
+    "status": "processed",
+    "excerpt": "AI 编码工具真正危险之处不在能力而在「危险地有说服力」——五分钟得到能跑的 REST API，直到资深工程师在 PR 上问「为什么这样处理」而你答不上来，因为代码不是你写的。AI 是工程基础的乘数：理解是 7 乘出 70，理解是 0 乘完还是 0——只是十倍速生产技术债；复制粘贴跳过的恰恰是模式识别生长的摩擦（N+1/竞态/抽象腐化）。自然语言不是编程语言：编译器以 100% 确定性翻译你的精确指令，而「让一个数递增」留下起点/终点/步长/溢出四连问——LLM 用猜测填空，未声明的假设是 bug 的出生地。初级工程师的门槛没有消失而是上移：公司要的是能验证、调试、推理 AI 产出代码的人；五习惯收尾——别让 AI 接手一个你自己解不了的任务。",
+    "image": "covers/2026-12-13-proper-junior-developer-ai-world.svg",
+    "cardImage": "covers/2026-12-13-proper-junior-developer-ai-world.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-13-proper-junior-developer-ai-world.md"
+  },
+  {
     "slug": "2026-12-12-agent-reliability-metrics-70pct",
     "title": "AI Agent Reliability Metrics: Why Four Agents With the Same 70% Accuracy Need Four Different Fixes",
     "author": "Brian James Curry",
