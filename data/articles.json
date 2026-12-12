@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-12-agent-reliability-metrics-70pct",
+    "title": "AI Agent Reliability Metrics: Why Four Agents With the Same 70% Accuracy Need Four Different Fixes",
+    "author": "Brian James Curry",
+    "date": "2026-12-12T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@brian-curry-research/ai-agent-reliability-metrics-why-four-agents-with-the-same-70-accuracy-need-four-different-fixes-6bbbcdd72053",
+    "status": "processed",
+    "excerpt": "四个 Agent 在同一测试集上准确率几乎并列（70.3%/70.5%/71.1%/70.9%），各自藏着不同缺陷，准确率一个也看不见。一致性：A「会就是会」pass⁸=58.0%，B「每题 70/30 赌博」pass⁸=12.0%（τ-bench 的 pass^k：C(c,k)/C(n,k) 均值；GPT-4o 零售场景 pass⁸<25%）； outcome consistency (2p−1)²：A 0.91 vs B 0.34。鲁棒性：C 测试措辞上与 A 同强、客户真实措辞下 71.1%→43.5%（鲁棒比 0.61）——只测自己精心写的用例就会放行。校准：D 干活与 A 一样好但永远说 86%-99% 置信——ECE 0.208、AUROC 0.51（掷硬币）；人工复核队列对 D 无效（送审最不自信 20% 后 28.4%→28.0%，因为它的自信与对错无关）。框架来自普林斯顿 2026《Towards a Science of AI Agent Reliability》12 指标：「准确率提升不会自动带来可靠性」。",
+    "image": "covers/2026-12-12-agent-reliability-metrics-70pct.svg",
+    "cardImage": "covers/2026-12-12-agent-reliability-metrics-70pct.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-12-agent-reliability-metrics-70pct.md"
+  },
+  {
+    "slug": "2026-12-12-pinterest-dash-data-science-agent",
+    "title": "Building an internal data science agent at Pinterest",
+    "author": "Rahul Chaudhary",
+    "date": "2026-12-12T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/pinterest-engineering/building-an-internal-data-science-agent-at-pinterest-fa90771b8dd4",
+    "status": "processed",
+    "excerpt": "Pinterest 内部数据科学 Agent「Dash」从个人项目长成 350+ 人使用的官方工具，六层拆解：执行层（朴素工具循环+数据科学家卫生习惯——分区过滤/先查 schema/中间暂存表/超时升级梯，失败必须换策略而非重试——盲重试 94% 跟在 schema 错误后）；上下文层（Skills 可共享知识包/Projects 持久工作区/Repos 只存指针按需读取）；个性化层（单行 learnings 沉淀+查询历史画像卡，需显式 opt-in）；模态层（一条主干五种表面：Web/Slack/MCP/定时任务/深度研究）；成品层（对话终点是可共享文档且自动更新）；信任层（SQL 全程可见/工具轨迹/先声明假设/命名中间表可复现）——基准 88% 首过率、定制上下文推到 100%。六条教训核心：规则写在代码里而非提示词里，上下文复利，信任来自透明。",
+    "image": "covers/2026-12-12-pinterest-dash-data-science-agent.svg",
+    "cardImage": "covers/2026-12-12-pinterest-dash-data-science-agent.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-12-pinterest-dash-data-science-agent.md"
+  },
+  {
+    "slug": "2026-12-12-two-charts-footnotes-first",
+    "title": "Two Charts, 6.9 Million Views. Read the Footnotes First.",
+    "author": "Sai Kumaresh",
+    "date": "2026-12-12T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@saikumaresh/two-charts-6-9-million-views-read-the-footnotes-first-da3dd479e05b",
+    "status": "processed",
+    "excerpt": "马斯克对着两条垂直上升的曲线说「Welcome to the Singularity」，690 万浏览。数据工程师读的是脚注：数学题图表 2025 年 9 月起把 Erdős 问题库（上千道、多数偏小）并入「著名问题」计数——分母在同一时刻变大变细，斜率前后不可比；且是累计图（只会上升）；网络攻击图是 60 天均值年化（9,800 是年化速率不是过去一年事件数，玩具模型 1.5 倍）、从已发布图表数字化重描（拷贝的拷贝）、拐点只标注 GLM-5.3 权重发布（单标注非归因——FBI 通报里攻击者最常用的是 DeepSeek）。底下的事都是真的（OpenAI 反例/陶哲轩百题/Bridgewater 三分之一概率），但形状在做事件之外的工作。脚注审计五问+仪表盘三条落地（指标定义版本化/率挨着累计放/窗口写进标题）。",
+    "image": "covers/2026-12-12-two-charts-footnotes-first.svg",
+    "cardImage": "covers/2026-12-12-two-charts-footnotes-first.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-12-two-charts-footnotes-first.md"
+  },
+  {
     "slug": "2026-12-11-neuralese-latent-reasoning-cot-monitoring",
     "title": "Neuralese: Why Latent Reasoning Breaks CoT Monitoring",
     "author": "Rahul Kumar Giri",
