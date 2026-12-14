@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-14-netflix-inference-model-serving",
+    "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
+    "author": "Rajat Shah, Fan Yang, Daneo Zhang",
+    "date": "2026-12-14T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/netflix-techblog/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1",
+    "status": "processed",
+    "excerpt": "Netflix ML 服务平台（数百模型类型、约 100 万 QPS）的推理层演化三部曲：进程内函数调用（Java 路径+JNI 绑定 LibTorch/TensorFlow——工作流与运行时共享 JVM 的四堵天花板：JNI 维护成本/共享线程池与内存/原生内存隐性增长被 OS 杀进程/唯一旋钮是缩放整个应用）→ 独立推理服务 MSS（gRPC 前端+可插拔引擎 Triton/vLLM，GPU 进入推荐工作流；代价=第二套控制面+自定义 API 每请求重序列化+双推理路径并存）→ 统一推理服务（Open Inference Protocol KServe V2 标准协议+统一控制面联合部署路由+单一推理路径，JNI 弃用）。基准实测：legacy JNI 只扛住 120 rps 供给中的 89、p99 近 7.9 秒；网络跳数仅 +2ms/681——损失在推理集群内排队与线程争用。",
+    "image": "covers/2026-12-14-netflix-inference-model-serving.svg",
+    "cardImage": "covers/2026-12-14-netflix-inference-model-serving.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-14-netflix-inference-model-serving.md"
+  },
+  {
+    "slug": "2026-12-14-attack-surface-moves-system1",
+    "title": "When the Model Stops Talking, the Attack Surface Moves",
+    "author": "Jose Baena Cobos",
+    "date": "2026-12-14T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/towards-artificial-intelligence/when-the-model-stops-talking-the-attack-surface-moves-ab60a9e23672",
+    "status": "processed",
+    "excerpt": "用 Jev（TypeSafe AI）这类判别式 System 1 决策原语（Choice 枚举/Score 有界量规/Noul 神经布尔，单次前向约 70ms、$0.042/百万输入 token、输出不计费）替换生成式 LLM 路由后：指令注入 largely eliminated——Noul 只返回浮点数，发不出 markdown 图片标签窃凭据；「像用 Safetensors 换掉 Pickle 消除模型加载期任意代码执行」。但攻击面移到三处：①分类器逃逸（good words attacks 二十年前反垃圾邮件战回归——0.58 被良性注释压到 0.08 跨过 ≤0.10 自动归档门）；②饱和 fallback 分支（把 Noul 推向 0.50 中点→大量流量涌进贵 100 倍的前沿 LLM+掩埋真实入侵）；③微决策扇出失去因果可解释性（一次请求静默扇出 40-50 个 Noul 调用，日志只剩 step_14_auth_override: noul=0.912 没有任何 trace 说哪个 token 推过了线）。处方：清洗截断不可信字段/不对称阈值 fail closed（0.95 校准对自适应攻击者可能是 100% 错）/限流不确定性尖峰（max(p,1-p) 滚动追踪）/异步抽检 1-2% 高置信快路径。",
+    "image": "covers/2026-12-14-attack-surface-moves-system1.svg",
+    "cardImage": "covers/2026-12-14-attack-surface-moves-system1.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-14-attack-surface-moves-system1.md"
+  },
+  {
     "slug": "2026-12-13-proper-junior-developer-ai-world",
     "title": "Being a Proper Junior Developer in an AI World",
     "author": "Hasan Safa Kenger",
