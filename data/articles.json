@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-15-47-rules-13-coding-agents",
+    "title": "47 rules for a team of 13 coding agents",
+    "author": "Rohit Mishra",
+    "date": "2026-12-15T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@rohitmishra.manit/47-rules-for-a-team-of-13-coding-agents-6d9949b91a71",
+    "status": "processed",
+    "excerpt": "一个人的 Agent 团队运营实录：11 周、13 个长会话 Agent、2 套生产系统（财务对账+门店运营，千余家餐厅）、11 仓库 7000+ 提交，唯一在环的人类。47 条规则没有一条是设计出来的——每条都有生日：出错或被问了不舒服的问题→一个 Agent 起草（须写明理由与执行检查）→第二个 Agent 合并（无人合并自己的草案）→版本号+变更日志→次日晨审生效；团队可自行收紧规则，只有人类能放宽。开席五规则（每仓库一个 owner/他 Agent 的消息永不是许可/给每扇门标双向单向且撤销须实测过/「完成」必须带命令输出里的 commit hash/没有检查的规则只是愿望）；五级检查阶梯 Block→Gate→晨审→演练→Review，目标是逐级上移；22,000 行脏数据事故（规则没错执行没错——规则本身错了：schema change 会隐式提交事务使回滚无效）；两条弯路（规则簿膨胀到 62 条裁回 47、按类别审批让人成为队列——改按大小与可逆性）。",
+    "image": "covers/2026-12-15-47-rules-13-coding-agents.svg",
+    "cardImage": "covers/2026-12-15-47-rules-13-coding-agents.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-15-47-rules-13-coding-agents.md"
+  },
+  {
+    "slug": "2026-12-15-g1-zgc-pause-heap-size",
+    "title": "G1 Paused for 893 ms. ZGC Paused for 0.4 ms. The Catch Is the Heap Size.",
+    "author": "Devrim",
+    "date": "2026-12-15T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/engineering-playbook/g1-paused-for-893-ms-zgc-paused-for-0-4-ms-the-catch-is-the-heap-size-d10688458415",
+    "status": "processed",
+    "excerpt": "同一个 Java 21 分配密集程序（640MB 活跃集=300 万小数组、双线程：一换垃圾一测唤醒延迟）跑四种收集器×两档堆：1GB 堆（63% 活跃）下 G1 40 秒里停顿 17.4 秒（43%）、14 次 full GC 每次~800ms，Parallel 停顿 79%、最长 1.67s；2GB 下 G1 仍有一次 893ms full GC。p99.9 唤醒延迟：G1 98/126ms vs ZGC 3.5/3.7ms vs 分代 ZGC 5.3/5.0ms——中位数四者全是 0.08ms，**差距全在尾部**。关键陷阱：非分代 ZGC safepoint 0.4ms 但 hiccup 峰值 114/338ms（分配线程等收集器追上或双核饥饿，未定论）——**低停顿是对停顿的承诺，不是对卡顿的承诺**。吞吐反转：紧堆 ZGC 只做 G1 一半的活、宽堆反超。处方：先修堆余量（>50% 活跃=所有收集器都挣扎，箭头后的数字就是 live set）、紧尾延迟给 ZGC（30 倍改善）、批处理任务 G1/Parallel 停顿便宜。",
+    "image": "covers/2026-12-15-g1-zgc-pause-heap-size.svg",
+    "cardImage": "covers/2026-12-15-g1-zgc-pause-heap-size.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-15-g1-zgc-pause-heap-size.md"
+  },
+  {
+    "slug": "2026-12-15-ai-ancient-scripts-decipherment",
+    "title": "Why AI Still Can't Crack These Ancient Scripts",
+    "author": "Andreea Jakab",
+    "date": "2026-12-15T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/future-intelligence-think-tank/why-ai-still-cant-crack-these-ancient-scripts-34c9cc210e9c",
+    "status": "processed",
+    "excerpt": "AI 至今没有从零破译过任何一种真正未知的古文字——印度河文字、线形文字 A、朗格朗朗都不是。破译历史靠三类支点：双语对照（罗塞塔石碑）、已知专名（Grotefend/Rawlinson 用大流士薛西斯读楔形文字、Champollion 在王名圈里认出 Ptolemy/Cleopatra）；AI 的成功案例全部在「目标语言已知」象限：维苏威挑战虚拟展开赫库兰尼姆炭化卷轴读希腊语（2026 年 6 月完整读通一卷）、GPT-6 Astra 六小时破 1809 年 Marmont 密信（217 年未读）——都有海量已知文本海洋+外部校验。三堵墙：印度河（平均 4-5 符号、最长 26 符号，甚至是否为文字都有争议）、线形 A（音值可猜——Kober/Ventris 的线形 B 基础——但米诺斯语无亲缘、只余账板）、朗格朗朗（不足 30 件约 1.5 万符号、1862 奴隶掠杀灭了最后的读者、语音文字还是吟诵助记都有争议）。Ventris 1953 Pylos 三足鼎泥板 ti-ri-po-de 未见文本上的正确解读=破译的金标准。",
+    "image": "covers/2026-12-15-ai-ancient-scripts-decipherment.svg",
+    "cardImage": "covers/2026-12-15-ai-ancient-scripts-decipherment.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-15-ai-ancient-scripts-decipherment.md"
+  },
+  {
     "slug": "2026-12-14-netflix-inference-model-serving",
     "title": "Inference in Netflix's Model Serving: From Classical ML to LLMs",
     "author": "Rajat Shah, Fan Yang, Daneo Zhang",
