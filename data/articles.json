@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-16-designing-two-audiences-humans-ai-agents",
+    "title": "Designing for Two Audiences: Humans and AI Agents",
+    "author": "Gin Ouyang",
+    "date": "2026-12-16T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@ginouyang/designing-for-two-audiences-humans-and-ai-agents-6e48b92f185c",
+    "status": "processed",
+    "excerpt": "设计师独立开发 iOS 应用 Isleo（Figma/Blender/React Native/TestFlight 全链路）后的信任观察：自动化测试通过+构建分发成功≠产品可信——自用发现登录态异常、引导不足、动画缺失，早前 waitlist 界面显示提交成功而邮箱根本没进库——「界面看起来完成了，底层系统没有正确运转」。信任不是放弃控制：是拥有足够的可见性，知道何时可以委托、何时该介入。语音驱动编码实验分离了「表达意图的方式」与「执行意图的环境」。核心假说：**软件可能越来越需要为两个受众设计——人类需要支撑理解、创造、判断与决策的信息；Agent 需要支撑解释、执行、一致性与验证的信息**——设计系统对我视觉上有意义≠包含足够显式信息让 Agent 可靠实现（截图传达外观但不说明按钮跨状态的行为）；Agent 接手实现后人类注意力将上移到高层表征（什么变了/影响什么/测了什么/风险何在），不是隐藏复杂度而是在合适的层级参与复杂度。",
+    "image": "covers/2026-12-16-designing-two-audiences-humans-ai-agents.svg",
+    "cardImage": "covers/2026-12-16-designing-two-audiences-humans-ai-agents.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-16-designing-two-audiences-humans-ai-agents.md"
+  },
+  {
+    "slug": "2026-12-16-unicode-tag-smuggling-mcp-hosts",
+    "title": "Unicode Tag Smuggling, Fail-Closed Retrieval Receipts, and Delegated Authority in MCP Hosts",
+    "author": "Justin Aharoni",
+    "date": "2026-12-16T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@jaharoni/unicode-tag-smuggling-fail-closed-retrieval-receipts-and-delegated-authority-in-mcp-hosts-e7dc678f603f",
+    "status": "processed",
+    "excerpt": "MCP 宿主的三个静默失败点与确定性修法（aegis-bot-shield 零依赖 Python 3.11+ 库+Cloudflare Edge Worker）：①Unicode Tag 字符（U+E0000-E007F）/零宽连接符/双向覆盖标记藏在工具 schema 与 PR 评论里——人类看到干净 ASCII，LLM tokenizer 读到隐形指令流；修法=单遍预编译删除表+隐藏 HTML 注释清除+NFKC 规范化（典型 JSON-RPC 载荷亚 2ms）；②Agent 记忆检索的「缺证放行」——许多适配器在 hash 缺失/截断/未验证时静默继续，fail-closed 回执契约反转为：每条记忆必须携带对精确 UTF-8 字节序列的 64 位 SHA-256 回执，缺失/畸形/失配即在上下文组装前停机（回执绑定来源 URI+检索时间戳）；③委托权_chain——环境 bearer token 让只读汇总 Agent 被诱导调用写权限工具，修法=HMAC 签名护照（aud+显式 scope+300 秒 TTL 硬上限+jti 防重放缓存）+子 scope 必须为父授权严格子集。",
+    "image": "covers/2026-12-16-unicode-tag-smuggling-mcp-hosts.svg",
+    "cardImage": "covers/2026-12-16-unicode-tag-smuggling-mcp-hosts.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-16-unicode-tag-smuggling-mcp-hosts.md"
+  },
+  {
     "slug": "2026-12-15-47-rules-13-coding-agents",
     "title": "47 rules for a team of 13 coding agents",
     "author": "Rohit Mishra",
