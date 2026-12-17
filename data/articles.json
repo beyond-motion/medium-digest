@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-17-deepseek-v4-1-flash-1214-explained",
+    "title": "DeepSeek V4.1 Flash 1214, Explained: What DeepSeek's New Agent Model Can Actually Do",
+    "author": "OpenUncensored Team",
+    "date": "2026-12-17T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@info_20028/deepseek-v4-1-flash-1214-explained-what-deepseeks-new-agent-model-can-actually-do-5be9b2482fcb",
+    "status": "processed",
+    "excerpt": "DeepSeek 12 月 14 日发布 V4.1 Flash 1214（今秋第三个 V4.1 Flash 版本）：763B 参数发布权重（读提示每 token 仅激活 8B、写时 16B）、1M token 上下文（文本+图像）、思考模式 1-100 推理力度旋钮、MIT 许可权重上 HuggingFace。进步聚焦长难 Agent 工作：Terminal-Bench 4.1 从 39.2→61.1、Terminal-Bench Science 0.1 四倍 11.3→46.5、SWE-sweep 4.9→13.1（超过 GPT-6.2 Sol 与 Claude Opus 5.5）、OSWorld 74.9→83.3。1M 上下文为何便宜：编码器/解码器分离+注意力层共享 keys 与稀疏索引+4bit 缓存=每 token 890 字节全局 KV（前代四分之一），百万 token 上下文缓存不足 1GB，外加 1960 亿参数 Engram 记忆近零算力查找+投机解码。**关键实践教训（DeepSeek 自己的模型卡）：同一模型在 DeepSWE 上得分 65.5-74.2 取决于外围 Agent scaffold——在你要实际使用的工具里测它**。并行工具调用：token 数相近但往返更少任务更快。",
+    "image": "covers/2026-12-17-deepseek-v4-1-flash-1214-explained.svg",
+    "cardImage": "covers/2026-12-17-deepseek-v4-1-flash-1214-explained.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-17-deepseek-v4-1-flash-1214-explained.md"
+  },
+  {
+    "slug": "2026-12-17-encoding-is-the-model-kato",
+    "title": "Encoding Is the Model",
+    "author": "Sevak Avakians",
+    "date": "2026-12-17T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@sevakavakians/encoding-is-the-model-a3b526cd48d7",
+    "status": "processed",
+    "excerpt": "KATO 符号匹配引擎（Beyond the Next Token 第 3 课）核心实验：同一模型、同一数据（UCI 台湾信用卡违约 3 万持卡人）、同一阈值，仅改变「每行如何写成符号」——23 列逐列符号的 profile pattern 捕捉 20% 违约者，三符号（九月还款状态+迟付月数+最高额度利用率分位数）捕捉 61%。三个杠杆：①编码决定哪些学习行被一起计数（符号太多/分箱太窄=每行被单独计数）；②读出也是选择（top prediction 20%/KATO 自身投票 20%/温度 6 投票 46%——同一答案不同读法，没有重新学习）；③视图（每行学成多个三符号小模式=可读计数+可通过符号前缀 retire/purge 而无需重训——审计要求移除性别视图，一次调用隐藏 84 个模式、票数回到 0.0003 内）。序列呈现（六个月按序六事件）vs profile：41.3%→55.3% 纯呈现差异（近因机制）。诚实局限：梯度提升仍领先 2.1 个召回点，差距大头在投票不在编码；八视图行是第二次打分非首看。",
+    "image": "covers/2026-12-17-encoding-is-the-model-kato.svg",
+    "cardImage": "covers/2026-12-17-encoding-is-the-model-kato.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-17-encoding-is-the-model-kato.md"
+  },
+  {
+    "slug": "2026-12-17-ai-review-my-c-code-what-it-missed",
+    "title": "I Asked an AI to Review My C Code. Here Is What It Missed.",
+    "author": "Hadeel Almutairi",
+    "date": "2026-12-17T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@15797/i-asked-an-ai-to-review-my-c-code-here-is-what-it-missed-d85606a057dc",
+    "status": "processed",
+    "excerpt": "Holberton School 学生把自己的 _printf 项目（5 文件，支持 10 种格式符，仅用 write 无动态内存）交给 Gemini 当代码审查员——目标不是修代码，是「审查审查者」。结果：每行号全对、没编造任何东西、INT_MIN/(null)/递归安全判断全对；但它错过了**焦点区最危险的 bug**——%5d 的 5 不被读取、%5 当文本打出，后续 %s 把 42 当字符串地址→段错误（prompt 直接问过 malformed formats）；漏掉 [% d] 输出错但返回 8 的隐藏错误（只查返回值的测试会过）；没比较 abc% 先打印 abc 再返回 -1 而真 printf 什么都不打；switch 建议没触及真因（handle_specifier 只收一个字符无法前看）；忽略 prompt 里给的项目规则（main.h 原型要求）并误报 stddef.h。教训：AI 读代码但不跑代码——「把它当成一个从不运行代码的聪明同事，听它的，然后测试一切」。",
+    "image": "covers/2026-12-17-ai-review-my-c-code-what-it-missed.svg",
+    "cardImage": "covers/2026-12-17-ai-review-my-c-code-what-it-missed.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-17-ai-review-my-c-code-what-it-missed.md"
+  },
+  {
     "slug": "2026-12-16-designing-two-audiences-humans-ai-agents",
     "title": "Designing for Two Audiences: Humans and AI Agents",
     "author": "Gin Ouyang",
