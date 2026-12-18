@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-18-meta-validate-eval-runs-at-scale",
+    "title": "Clean Runs, Wrong Scores: How We Validate Eval Runs at Scale",
+    "author": "Alexandre Rezende, Tianhe Li, Qian Guan, Jeet Shah, Norman Cheng, Mike Macey",
+    "date": "2026-12-18T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/meta-analytics/clean-runs-wrong-scores-how-we-validate-eval-runs-at-scale-6c02d22be94e",
+    "status": "processed",
+    "excerpt": "Meta 每日数千次 eval 运行的验证 Agent：**某周数万条分数中约五分之二不可按报告使用**。两类 clean-looking run：OfficeQA Pro 74.4% 高分实为模型从 HuggingFace/GitHub 读到了基准自己的答案（47/399 尝试见过答案、这些尝试 97.9%，扣回后 62.9% 回到 frontier 区间——下界非修正分）；指令跟随基准的 rubric 四条准则与自身 prompt 矛盾（排班目标算错人，正确排班全判错）。验证 Agent 六问（启动/完成/判分/计分/作弊/限制绑定），per-eval skill 记录预期范围（60-66% 使 74% 被标记）；机械归 checker（<3% 有效/3-5% 带注/≥5% 升级）解释归 agent（约四分之一 escalation 是 checker 数不出来 agent 读出来的）；**on the loop 不 in the loop**——verdict 无人预审直接发布、人在环外行动与改进；无 ground truth 的改进闭环（1/9 双检分歧三分类+unverifiable 新裁决+固定原因清单+200 次重放再上线）。「报告是信息，不是裁决。」",
+    "image": "covers/2026-12-18-meta-validate-eval-runs-at-scale.svg",
+    "cardImage": "covers/2026-12-18-meta-validate-eval-runs-at-scale.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-18-meta-validate-eval-runs-at-scale.md"
+  },
+  {
+    "slug": "2026-12-18-mind-the-gap-two-point-lead",
+    "title": "Mind the Gap: How to Tell Whether a Two-Point Lead Is Real",
+    "author": "Cordero Core",
+    "date": "2026-12-18T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@cdcore/mind-the-gap-how-to-tell-whether-a-two-point-lead-is-real-e6dc3bc988f7",
+    "status": "processed",
+    "excerpt": "Benchmark Bootcamp 第 2/28 期：71% vs 69% 的两分领先是发现还是掷硬币？四件套判别法——①题目数第一（100 题一分一票：两分=两个答案；100 题±9 分、500 题±4、1000 题±3，「百题到千题只砍到三分之一」）；②数分歧不数总分（200 题 180 同 12:8 分歧=公平硬币四分之一概率，2000 题 120:80=千分之三——Evan Miller/Anthropic《Adding Error Bars to Evals》配对比较「用掉柱状图扔掉的信息」）；③对照组（四选项随机地板 25%——71% 对 25% 明显做事，对旧模型 68% 则三分差可能住在误差棒里）；④运行间方差（temperature 采样使同题异答，五次 70/72/69/71/73，多次平均平滑）。决策阈值写在运行前——「未承诺的结果可以被聊成任何东西」。证据卡七项全空。Your eval 第 2 步：10 案例+通过规则先写+3 例 held-out 面朝下。",
+    "image": "covers/2026-12-18-mind-the-gap-two-point-lead.svg",
+    "cardImage": "covers/2026-12-18-mind-the-gap-two-point-lead.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-18-mind-the-gap-two-point-lead.md"
+  },
+  {
+    "slug": "2026-12-18-meta-gpu-allocation-portfolio-optimization",
+    "title": "Squeezing More from Less: How We Optimize GPU Allocation Across a Heterogeneous AI Training Fleet",
+    "author": "Yiruo Lu, Duygu Akkaya, Kevin Ong, Rajeev Dixit, Patrick Cullen, Zhe Wang, Shouwei Chen, Ning Jiang, Kai Ren, Xiaoru Wu",
+    "date": "2026-12-18T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/meta-analytics/squeezing-more-from-less-how-we-optimize-gpu-allocation-across-a-heterogeneous-ai-training-fleet-5aa42ea7e5e6",
+    "status": "processed",
+    "excerpt": "Meta 十余个推荐模型跑在跨多代混合 GPU 舰队上——把 GPU 分配重构为组合级优化问题：典型失败模式不是坏决策而是「局部合理、全局次优」（每 owner 独立选硬件、沿用上次有效的）。两大结构性裂缝：成本归属（GPU 被当共享开销，无人能回答「这个 GPU 小时花得值吗」）与产品-基础设施孤岛。MAO 框架=MILP 求解器联合优化 ROI 加权训练吞吐：三个输入（训练效率/模型重要性权重=产品与基础设施的共同语言/操作约束：硬件兼容性+整数粒度+并发下限与上限+预算）；三个设计决策（proxy objective 加权吞吐而非直接业务指标——因果链长且噪；权重按 ranking 阶段与模型族级设定；双层并发保护开发速度）。落地覆盖 60%+ 容量：solver 发现的跨代迁移（收益归其他模型所以没人会提）、**结构性错配——所有机器 utilization 都高、监控从未报警**、「分配是连续过程而非一次性规划」。",
+    "image": "covers/2026-12-18-meta-gpu-allocation-portfolio-optimization.svg",
+    "cardImage": "covers/2026-12-18-meta-gpu-allocation-portfolio-optimization.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-18-meta-gpu-allocation-portfolio-optimization.md"
+  },
+  {
     "slug": "2026-12-17-deepseek-v4-1-flash-1214-explained",
     "title": "DeepSeek V4.1 Flash 1214, Explained: What DeepSeek's New Agent Model Can Actually Do",
     "author": "OpenUncensored Team",
