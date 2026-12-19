@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-19-faire-image-overlay-detection",
+    "title": "Reading between the pixels: what image overlays cost brands and how we detect them at catalog scale",
+    "author": "Linn Xia (Faire)",
+    "date": "2026-12-19T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/faire-the-craft/reading-between-the-pixels-what-image-overlays-cost-brands-and-how-we-detect-them-at-catalog-scale-3eadcdc311c5",
+    "status": "processed",
+    "excerpt": "Faire 用「embedding 优先」架构检测商品图上的水印贴图：SigLIP-2 向量一次编码多处复用、线性探针筛查全目录、VLM 只细看被标记的 5%、规则层秒级改判——成本不到全量调 LLM API 的十分之一。实测：贴图图每印象订单少 5.6%，点击后下单意愿还降 2.8%，外加搜索排名反馈循环的第三重损失。",
+    "image": "covers/2026-12-19-faire-image-overlay-detection.svg",
+    "cardImage": "covers/2026-12-19-faire-image-overlay-detection.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-19-faire-image-overlay-detection.md"
+  },
+  {
+    "slug": "2026-12-19-pinterest-rl-auto-bidding",
+    "title": "Reinforcement Learning for Smarter, Safer Auto-Bidding at Pinterest",
+    "author": "Yichu Zhou, Qinyi Chen, Fei Feng (Pinterest Engineering)",
+    "date": "2026-12-19T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@Pinterest_Engineering/reinforcement-learning-for-smarter-safer-auto-bidding-at-pinterest-c83d8142d2fd",
+    "status": "processed",
+    "excerpt": "Pinterest 不用 RL 直接出价，而是让它每天为每个广告活动生成 PID 控制器参数写入 S3 查找表——有界动作空间保住生产安全、零在线推理开销。三个关键创新：双头 Q 网络（预算利用率+CPC 分头训练、推理时按生命周期自适应融合）、线性 β(d) 加权（唯一收入非负的变体）、相对提升奖励塑形（把学习目标从绝对指标改成「比生产基线好多少」，收入提升 0.08%→2.77%）。",
+    "image": "covers/2026-12-19-pinterest-rl-auto-bidding.svg",
+    "cardImage": "covers/2026-12-19-pinterest-rl-auto-bidding.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-19-pinterest-rl-auto-bidding.md"
+  },
+  {
+    "slug": "2026-12-19-tokens-are-not-time",
+    "title": "Tokens Are Not Time: Making Multi-Agent LLM Systems More Efficient",
+    "author": "Xinyan Hu, Haoxiang Guo, Forrest Zhu, Chenrui Yan, Zixuan Lu, Tuo Zhang",
+    "date": "2026-12-19T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@lzx201012023/tokens-are-not-time-making-multi-agent-llm-systems-more-efficient-3b9e54f1539e",
+    "status": "processed",
+    "excerpt": "哥大高性能机器学习课程项目实测四种多 Agent 协作形态：token 数与 GPU 时间是两回事——共享前缀重排让 dense debate 多处理 76% 的 token 反而省 15.2% GPU 时间；「精简修订」指令砍掉 52.6% GPU 开销而准确率只动 0.11 个百分点；路由策略改了没用，因为缓存占用早已打满。",
+    "image": "covers/2026-12-19-tokens-are-not-time.svg",
+    "cardImage": "covers/2026-12-19-tokens-are-not-time.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-19-tokens-are-not-time.md"
+  },
+  {
     "slug": "2026-12-18-meta-validate-eval-runs-at-scale",
     "title": "Clean Runs, Wrong Scores: How We Validate Eval Runs at Scale",
     "author": "Alexandre Rezende, Tianhe Li, Qian Guan, Jeet Shah, Norman Cheng, Mike Macey",
