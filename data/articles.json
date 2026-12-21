@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-21-sixty-attempts-teaching-the-harness",
+    "title": "Sixty attempts in: the factory's hardest milestone is teaching the harness, not the model",
+    "author": "Luiz Cesar Spies",
+    "date": "2026-12-21T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@luiz.spies/sixty-attempts-in-the-factorys-hardest-milestone-is-teaching-the-harness-not-the-model-a9d558f3406a",
+    "status": "processed",
+    "excerpt": "Jormung 软件工厂第 60 次无人值守尝试卡在里程碑 m2ha_2：任务树被历史版本提交的 31 个链式垃圾函数毒化，每轮要求模型「一次写入里删 31 个函数再拆文件」超出写入上限——不是模型笨，是轮次结构让任务不可完成。修法 B-84 是通用的：确定性清理交给机器、判断性工作留给模型，修复本身也要过双极探针证明。",
+    "image": "covers/2026-12-21-sixty-attempts-teaching-the-harness.svg",
+    "cardImage": "covers/2026-12-21-sixty-attempts-teaching-the-harness.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-21-sixty-attempts-teaching-the-harness.md"
+  },
+  {
+    "slug": "2026-12-21-handoff-part-6-signed-calls",
+    "title": "The Handoff, Part 6: Signed Calls, Blank Column",
+    "author": "KRISHNA MOHAN AKURATHI",
+    "date": "2026-12-21T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/who-owns-the-call/the-handoff-part-6-signed-calls-blank-column-7e4fc9112833",
+    "status": "processed",
+    "excerpt": "六部曲收官：评估 Agent 90 秒带来 D8 的全部证据，「能找到买家的模型不是能制造买家的模型」——裁决「暂缓」并写下持留检验设计。三课：跟人走的家目录 deny 规则封死 Part 4 的写入事故（聊天批准压不过规则）；按决策而非按步骤记录所有权（19 行记分卡 14 行「未审」与 8 条全签决策日志的对照）；「名字和理由躺在工作必须等待的地方的人拥有决策，花钱的决策还得附带停止规则——其余都是良好意愿」。",
+    "image": "covers/2026-12-21-handoff-part-6-signed-calls.svg",
+    "cardImage": "covers/2026-12-21-handoff-part-6-signed-calls.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-21-handoff-part-6-signed-calls.md"
+  },
+  {
+    "slug": "2026-12-21-vancouver-utc-bookings",
+    "title": "Vancouver Kept Its Clocks. Bookings Stored in UTC Moved an Hour",
+    "author": "Gabriel Anhaia",
+    "date": "2026-12-21T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@anhaia.gabriel/vancouver-kept-its-clocks-bookings-stored-in-utc-moved-an-hour-7b901302f97a",
+    "status": "processed",
+    "excerpt": "温哥华废除了夏令时，「永远存 UTC」的预约立刻全错一小时：18:00Z 二月写作时是上午十点、十一月后读出来是十一点。修法是把承诺放回领域——存本地钟面时间+时区键、UTC 瞬时通过端口派生为可失效缓存；配 fold 往返探测、伪造时区规则的测试、启动时区断言与旧规则数据回填食谱。",
+    "image": "covers/2026-12-21-vancouver-utc-bookings.svg",
+    "cardImage": "covers/2026-12-21-vancouver-utc-bookings.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-21-vancouver-utc-bookings.md"
+  },
+  {
     "slug": "2026-12-19-faire-image-overlay-detection",
     "title": "Reading between the pixels: what image overlays cost brands and how we detect them at catalog scale",
     "author": "Linn Xia (Faire)",
