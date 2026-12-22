@@ -1,5 +1,31 @@
 [
   {
+    "slug": "2026-12-22-ai-values-check",
+    "title": "How to Check Your AI System Still Matches Your Values",
+    "author": "Catherine Hills",
+    "date": "2026-12-22T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@daughterofbev/how-to-check-your-ai-system-still-matches-your-values-f31d528b412b",
+    "status": "processed",
+    "excerpt": "设计师 Catherine Hills 提出「价值承诺必须层层存活」：一句「我们重视隐私」要从 Sense 阶段的愿景变成数据规则、再变成系统真实响应，跳过任何一步承诺就死在半路。检验方法朴素到近乎简陋——在每一阶段都问：系统还在兑现它承诺的价值吗？哪些被漏掉了？",
+    "image": "covers/2026-12-22-ai-values-check.svg",
+    "cardImage": "covers/2026-12-22-ai-values-check.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-22-ai-values-check.md"
+  },
+  {
+    "slug": "2026-12-22-ai-art-authorship",
+    "title": "Why Humans Should Not Claim Authorship of AI-Generated Art",
+    "author": "Angjelin Hila",
+    "date": "2026-12-22T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/generative-ai/why-humans-should-not-claim-authorship-of-ai-generated-art-3ef3224fd619",
+    "status": "processed",
+    "excerpt": "作者 Angjelin Hila（2023 动笔、2026 发表）的立场论：艺术是「过程刻入作品的索引」——人类艺术从被意识重压的情感构造中涌出，AI 生成物则是行为拟态基准下的统计工程；图灵的「模仿游戏」框定把文化命定到「行为不可分辨」之路上，而创造作为最高善是一种不能被强迫、只能被召唤的脆弱在世方式。",
+    "image": "covers/2026-12-22-ai-art-authorship.svg",
+    "cardImage": "covers/2026-12-22-ai-art-authorship.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-22-ai-art-authorship.md"
+  },
+  {
     "slug": "2026-12-21-sixty-attempts-teaching-the-harness",
     "title": "Sixty attempts in: the factory's hardest milestone is teaching the harness, not the model",
     "author": "Luiz Cesar Spies",
