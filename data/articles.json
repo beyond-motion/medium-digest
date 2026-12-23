@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-23-health-system",
+    "title": "AI Has Quietly Become Part of Our Health System, and Companies Must Build Responsibly",
+    "author": "Amitha Kalaichandran",
+    "date": "2026-12-23T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@amithakalaichandran/ai-has-quietly-become-part-of-our-health-system-and-companies-must-build-responsibly-ad7632912df1",
+    "status": "processed",
+    "excerpt": "医师兼流行病学家 Amitha Kalaichandran 的五力框架：AI 已默认进入「医疗就诊间隙」填补照护真空，接下来取决于五种力量——整合多重健康需求、重建被激励机制错位透支的信任、像公共卫生干预一样被研究（不假定有效）、全球健康不做事后考虑、以及把价值观写进数据设计（他们的问诊表排除种族字段）。",
+    "image": "covers/2026-12-23-health-system.svg",
+    "cardImage": "covers/2026-12-23-health-system.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-23-health-system.md"
+  },
+  {
+    "slug": "2026-12-23-driver-seat",
+    "title": "How to Stay in the Driver’s Seat as AI Agents Take Over Coding",
+    "author": "Matt Bentley",
+    "date": "2026-12-23T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/gitconnected/how-to-stay-in-the-drivers-seat-as-ai-agents-take-over-coding-ea2b4c9f07ca",
+    "status": "processed",
+    "excerpt": "工程领导者 Matt Bentley 的 14 分钟实操指南：AI 的即时增益背后是技术债与知识债的毒性组合——AI 放大你的知识让你敢做远超技能范围的事，而知识债让你失去判断对错的依据。解法是一套把人留在驾驶座的工程工作流：前置建上下文、自写详细实现计划、把「拷问式对齐」做进流程、DDD+事件风暴守住领域层、严格的自动化测试，以及手动写代码练判断。",
+    "image": "covers/2026-12-23-driver-seat.svg",
+    "cardImage": "covers/2026-12-23-driver-seat.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-23-driver-seat.md"
+  },
+  {
+    "slug": "2026-12-23-medium-eng-recsys",
+    "title": "Reverse Engineering our own algorithm for Better Recommendation Explanations",
+    "author": "Raphael Montaud",
+    "date": "2026-12-23T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/medium-eng/reverse-engineering-our-own-algorithm-for-better-recommendation-explanations-bd7ed791be14",
+    "status": "processed",
+    "excerpt": "Medium 工程师 Raphael Montaud 拆解「为什么你会看到这条内容」的解释机制：模型先选出推荐，团队再反过头来找出这篇内容与你匹配的真实原因（关注、阅读历史、加成、来源策略），按「显式先于隐式、作者>出版物>主题」排序——不假装能打开机器学习黑箱，而是给出用户能理解、能行动的尽力解释。",
+    "image": "covers/2026-12-23-medium-eng-recsys.svg",
+    "cardImage": "covers/2026-12-23-medium-eng-recsys.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-23-medium-eng-recsys.md"
+  },
+  {
     "slug": "2026-12-22-ai-values-check",
     "title": "How to Check Your AI System Still Matches Your Values",
     "author": "Catherine Hills",
