@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-24-ml-made-intuitive",
+    "title": "Machine Learning Made Intuitive",
+    "author": "Justin Cheigh",
+    "date": "2026-12-24T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/data-science/machine-learning-made-intuitive-fabd26f97f19",
+    "status": "processed",
+    "excerpt": "Justin Cheigh 用「 Justin-Melon」这个荒岛水果例子，把有监督学习的全流程走成一篇 9 分钟直觉课：定义问题→收数据与编码→探索性分析→选模型（先故意选错，看它为何只有 60%）→梯度下降训练——一只近视的滑雪者沿山坡找最低点。",
+    "image": "covers/2026-12-24-ml-made-intuitive.svg",
+    "cardImage": "covers/2026-12-24-ml-made-intuitive.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-24-ml-made-intuitive.md"
+  },
+  {
+    "slug": "2026-12-24-pca-deep-dive",
+    "title": "Principal Component Analysis with Python (A Deep Dive)",
+    "author": "Francesco Franco",
+    "date": "2026-12-24T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/operations-research-bit/principal-component-analysis-with-python-a-deep-dive-0c5195bff087",
+    "status": "processed",
+    "excerpt": "Francesco Franco 的 PCA 深挖教程：从维度灾难讲起，区分特征选择与特征提取，再用原生 Python 一步步做完 PCA-EIG 全流程——标准化、协方差矩阵、eigenpairs 分解、排序、投影矩阵。鸢尾花数据集上第一主成分 73%、前两维 96% 的方差解释率是全文的数字锚点，末尾明确了 EIG 与 SVD 两条路线的取舍。",
+    "image": "covers/2026-12-24-pca-deep-dive.svg",
+    "cardImage": "covers/2026-12-24-pca-deep-dive.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-24-pca-deep-dive.md"
+  },
+  {
+    "slug": "2026-12-24-limited-data-guide",
+    "title": "Where to Start when Data is Limited: A Guide",
+    "author": "Jake Minns",
+    "date": "2026-12-24T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/data-science/effective-ml-with-limited-data-where-to-start-194492e7a6f8",
+    "status": "processed",
+    "excerpt": "当数据只有几百条、标签又贵又难拿，机器学习怎么开局？Jake Minns 的小数据路线图：先用一张七问清单摸清数据约束，再按答案匹配十种技术——迁移学习、自监督、半监督、少样本/零样本、弱监督、主动学习、数据增强、多任务、集成、过程感知混合模型，并给出每种技术「为什么有用」与落地注意事项。",
+    "image": "covers/2026-12-24-limited-data-guide.svg",
+    "cardImage": "covers/2026-12-24-limited-data-guide.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-24-limited-data-guide.md"
+  },
+  {
     "slug": "2026-12-23-health-system",
     "title": "AI Has Quietly Become Part of Our Health System, and Companies Must Build Responsibly",
     "author": "Amitha Kalaichandran",
