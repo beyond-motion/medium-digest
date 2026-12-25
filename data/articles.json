@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-25-causal-ml-decisions",
+    "title": "Causal Machine Learning: Moving Beyond Prediction to Real Decisions",
+    "author": "Gabriel Nguyen",
+    "date": "2026-12-25T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/science-spectrum/causal-machine-learning-moving-beyond-prediction-to-real-decisions-1fe192b8dcda",
+    "status": "processed",
+    "excerpt": "模型能预测谁会流失，却答不出折扣到底有没有让人留下来。Gabriel Nguyen 的因果机器学习全景：Pearl 的因果阶梯、治疗/反事实/混杂三概念、DAG 与「别控制中介与碰撞变量」、四大方法（倾向得分/工具变量/因果森林/双机器学习）、ATE 与 CATE 之别，以及 Uber/Netflix/Amazon 的生产用法与 DoWhy/EconML/CausalML 三件套——还有四条最容易让你翻车的坑。",
+    "image": "covers/2026-12-25-causal-ml-decisions.svg",
+    "cardImage": "covers/2026-12-25-causal-ml-decisions.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-25-causal-ml-decisions.md"
+  },
+  {
+    "slug": "2026-12-25-hyperparam-explainability",
+    "title": "Explainability of the features? No! Of the hyperparameters.",
+    "author": "Dany Srage",
+    "date": "2026-12-25T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/defactoblog/explainability-of-the-features-no-of-the-hyperparameters-ad797918155f",
+    "status": "processed",
+    "excerpt": "Dany Srage 的主意很聪明：既然线性模型的权重与特征几乎对称，那就把「被解释者」反过来——用 SHAP 去解释「超参数如何影响模型性能」，造一个「预测性能」的元模型。XGBoost 两数据集实测：学习率最重要、gamma 可丢，min_child_weight 与 n_estimators 的表现在数据集之间会翻面。",
+    "image": "covers/2026-12-25-hyperparam-explainability.svg",
+    "cardImage": "covers/2026-12-25-hyperparam-explainability.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-25-hyperparam-explainability.md"
+  },
+  {
+    "slug": "2026-12-25-coach-agent",
+    "title": "You coach an engineer once. You coach an agent forever.",
+    "author": "Matt Whetton",
+    "date": "2026-12-25T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@mattwhetton/you-coach-an-engineer-once-you-coach-an-agent-forever-f0a7bf6e5209",
+    "status": "processed",
+    "excerpt": "Matt Whetton 的实战复盘：对人，教练会复利；对智能体，教练会衰减——行为在你写进上下文的瞬间最强，然后被增长的上下文、变化的工具、换掉的模型默默冲淡。行为不是可灌输的特质，而是周边系统的属性；解法是「教练环境，别教练记忆」。",
+    "image": "covers/2026-12-25-coach-agent.svg",
+    "cardImage": "covers/2026-12-25-coach-agent.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-25-coach-agent.md"
+  },
+  {
     "slug": "2026-12-24-ml-made-intuitive",
     "title": "Machine Learning Made Intuitive",
     "author": "Justin Cheigh",
