@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-28-alphago-move-37",
+    "title": "AlphaGo: Move 37, Home Alone, and the Machine That Stopped Needing Us",
+    "author": "Cordero Core",
+    "date": "2026-12-28T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@cdcore/alphago-move-37-home-alone-and-the-machine-that-stopped-needing-us-b475db480ba9",
+    "status": "processed",
+    "excerpt": "Cordero Core《我们如何走到今天》第 26/26 集圣诞特辑：从《小鬼当家》的作战计划讲到搜索与学习两半——深蓝的 1.26 亿局面/秒、TD-Gammon 的百万元自弈、AlphaGo 的两条直觉加搜索、第 37 手的二万分之一到 AlphaGo Zero 的 100:0——收尾是一个尖锐的问题：你的任务有记分牌吗？",
+    "image": "covers/2026-12-28-alphago-move-37.svg",
+    "cardImage": "covers/2026-12-28-alphago-move-37.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-28-alphago-move-37.md"
+  },
+  {
+    "slug": "2026-12-28-missing-function-call-benchmark",
+    "title": "One Missing Function Call Invalidated My Entire Benchmark",
+    "author": "Karthikzofficialmail",
+    "date": "2026-12-28T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@karthikzofficialmail/one-missing-function-call-invalidated-my-entire-benchmark-28e19f666055",
+    "status": "processed",
+    "excerpt": "一篇教科书级的「我的基准测试被一行代码搞砸了」自曝：PlantVillage 上五个架构比准确率，DenseNet 赢了 9 分——其实是因为漏调了各 backbone 自己的 preprocess_input。修好后 EfficientNetB0 从 0.4133 跳到 0.9903（+57.7 分）。作者还补了 shuffle 数据泄漏 bug、Grad-CAM 显示模型看背景、以及上线 demo 把苹果叶认成番茄。",
+    "image": "covers/2026-12-28-missing-function-call-benchmark.svg",
+    "cardImage": "covers/2026-12-28-missing-function-call-benchmark.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-28-missing-function-call-benchmark.md"
+  },
+  {
+    "slug": "2026-12-28-customer-already-in-room",
+    "title": "The Customer Already in the Room",
+    "author": "Bruno Baketarić",
+    "date": "2026-12-28T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/the-academic/the-customer-already-in-the-room-fe33996bbc9c",
+    "status": "processed",
+    "excerpt": "Bruno Baketarić 的长文书评：Marty Cagan 的产品运营模型来自「客户能说不」的公司，可企业 IT 的多数工作是「委托式」的——决定在创意之前就已做出。逐条检验模型的六个假设在内部 IT 还剩下哪些，结论是：模型最擅长的机器（产品发现）在替一个已经坐在房间里的人做代表。",
+    "image": "covers/2026-12-28-customer-already-in-room.svg",
+    "cardImage": "covers/2026-12-28-customer-already-in-room.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-28-customer-already-in-room.md"
+  },
+  {
     "slug": "2026-12-25-causal-ml-decisions",
     "title": "Causal Machine Learning: Moving Beyond Prediction to Real Decisions",
     "author": "Gabriel Nguyen",
