@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-30-close-encounters-2026",
+    "title": "Close Encounters: Medium Writers Remember the Famous Who Died in 2026",
+    "author": "Terrie Schweitzer",
+    "date": "2026-12-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/blog/close-encounters-medium-writers-remember-the-famous-who-died-in-2026-b0304e6ae9dd",
+    "status": "processed",
+    "excerpt": "Medium 官方编辑部自撰的年终特辑：2026 年告别的一批名人，由 Medium 作者写下自己与他们真实的相遇——给安迪·泰勒递过一份金枪鱼三明治、跟沃伦·巴菲特通了二十年信、跟多莉·帕顿共度一个夏天——一篇篇都是「差点错过」与「近距离」的私人回忆。",
+    "image": "covers/2026-12-30-close-encounters-2026.svg",
+    "cardImage": "covers/2026-12-30-close-encounters-2026.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-30-close-encounters-2026.md"
+  },
+  {
+    "slug": "2026-12-30-computer-use-agents",
+    "title": "Computer-Use Agents: Acting Through a Screen You Don't Control",
+    "author": "Pramod Srivastava",
+    "date": "2026-12-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@replytopramods.aws/computer-use-agents-acting-through-a-screen-you-dont-control-fe8ef2c2369f",
+    "status": "processed",
+    "excerpt": "Pramod Srivastava 用三个 Java 模拟程序把「通过屏幕操作」的风险讲透：一个供应商门户，三个 agent——天真版报了 3 个「已保存」实际只存 1 个，还附带银行账号被劫持与导出外泄；「耐心版」多等一拍、照样中招；只有闭环版（帧守卫+后置条件验证+把页面文字当数据+不可逆审批+出入站白名单+前后审计）才全过。核心原则：屏幕没有显示效果之前，动作只是个猜测。",
+    "image": "covers/2026-12-30-computer-use-agents.svg",
+    "cardImage": "covers/2026-12-30-computer-use-agents.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-30-computer-use-agents.md"
+  },
+  {
+    "slug": "2026-12-30-netflix-catalog-ml",
+    "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+    "author": "Netflix Technology Blog",
+    "date": "2026-12-30T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/netflix-techblog/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+    "status": "processed",
+    "excerpt": "Netflix 媒体 ML 平台 CPD Suite 重建实录：一个 45–60 分钟剧集以前中位 9 小时、p95 近 25 小时，实测只有 39% 是在算——61% 在等。不改一个模型、只改平台（缓存、合并请求、每 PR 独立环境、三终态事件），端到端提速 9 倍、p95 从 25 小时到 1 小时 18 分，缓存键里还带着代码版本。",
+    "image": "covers/2026-12-30-netflix-catalog-ml.svg",
+    "cardImage": "covers/2026-12-30-netflix-catalog-ml.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-30-netflix-catalog-ml.md"
+  },
+  {
     "slug": "2026-12-28-alphago-move-37",
     "title": "AlphaGo: Move 37, Home Alone, and the Machine That Stopped Needing Us",
     "author": "Cordero Core",
