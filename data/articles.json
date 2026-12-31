@@ -1,5 +1,44 @@
 [
   {
+    "slug": "2026-12-31-agent-skills-trust",
+    "title": "Agent Skills: Reusable Capability Is Not Inherited Trust",
+    "author": "Pramod Srivastava",
+    "date": "2026-12-31T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@replytopramods.aws/agent-skills-reusable-capability-is-not-inherited-trust-08b6e38161bf",
+    "status": "processed",
+    "excerpt": "Pramod Srivastava 的 Agent Skills 安全论文：天赋是一份可读的文档（SKILL.md），可重用的能力却不继承信任。三个 Java 模拟程序针对同一份 refund-policy 技能：按名字加载的初版把 412 行商户数据发到互联网上；闭环版把哈希、来源、授权、沙箱、复核、回滚六道门装上——「周二做过的一次评审，只对周二的字节有效」。",
+    "image": "covers/2026-12-31-agent-skills-trust.svg",
+    "cardImage": "covers/2026-12-31-agent-skills-trust.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-31-agent-skills-trust.md"
+  },
+  {
+    "slug": "2026-12-31-yolo-sports-tracking",
+    "title": "Basketball and Volleyball Tracking with YOLO from Broadcast Video",
+    "author": "Erfan Akbarnezhad",
+    "date": "2026-12-31T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@akbarnezhad1380/basketball-and-volleyball-tracking-with-yolo-from-broadcast-video-0ea81953c2d5",
+    "status": "processed",
+    "excerpt": "Erfan Akbarnezhad 把网球 YOLO 追踪扩到篮球与排球：十段电视转播、1,753 帧、全自动加少量手标。两个运动以相反的方式「打破」流水线——篮球检测器 853 帧里 819 帧报了球，最自信的框只有 341 帧在最终轨迹上；排球 900 帧 804 报球、763 对。他教了两招：按「整条轨迹」而不是逐帧挑框，以及用速度突变找触球点。",
+    "image": "covers/2026-12-31-yolo-sports-tracking.svg",
+    "cardImage": "covers/2026-12-31-yolo-sports-tracking.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-31-yolo-sports-tracking.md"
+  },
+  {
+    "slug": "2026-12-31-answer-key-cdcore",
+    "title": "Who Checks the Answer Key? Humanity’s Last Exam and the Trouble With Very Hard Tests",
+    "author": "Cordero Core",
+    "date": "2026-12-31T01:00:00.000Z",
+    "sourceUrl": "https://medium.com/@cdcore/who-checks-the-answer-key-humanitys-last-exam-and-the-trouble-with-very-hard-tests-071c4a01a948",
+    "status": "processed",
+    "excerpt": "Cordero Core 的 Benchmark Bootcamp 第 4/28 期：从一道 GPQA 化学题里「第一位审稿人答错了，却被算作同意答案」说起——谁有资格替答案键作证？HLE 的 2,500 题里，人类评审团估出 15.4% 有争议、FutureHouse 审计 29% 与已发表研究直接冲突、Epoch AI 抽查 48 题发现 22 题有毛病。答案键错了，比模型赢了更值得追问。",
+    "image": "covers/2026-12-31-answer-key-cdcore.svg",
+    "cardImage": "covers/2026-12-31-answer-key-cdcore.svg",
+    "hash": "",
+    "file": "content/articles/2026-12-31-answer-key-cdcore.md"
+  },
+  {
     "slug": "2026-12-30-close-encounters-2026",
     "title": "Close Encounters: Medium Writers Remember the Famous Who Died in 2026",
     "author": "Terrie Schweitzer",
